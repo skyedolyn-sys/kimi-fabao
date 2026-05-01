@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.nox/
+.tox/
+.mypy_cache/
+.ruff_cache/
+.site/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.pdf
+*.docx
+*.doc
+output/
+data/
+samples/
+tmp/
+*.ipynb_checkpoints/
+
+# Secrets (NEVER commit real API keys)
+.env
+.env.production
+credentials.json
+*.pem
+*.key
+
+# Docs build
+docs/_build/
+docs/.vitepress/dist/
